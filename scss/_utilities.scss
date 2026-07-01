@@ -1,0 +1,23 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+.header-container {
+  max-width: 1280px;
+  margin: auto;
+}
+.block {
+  display: block;
+}
+@mixin flex-layout(
+  $justify: flex-start,
+  $align: stretch,
+  $direction: row,
+  $gap: 0
+) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  flex-direction: $direction;
+  gap: $gap;
+}

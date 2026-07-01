@@ -1,0 +1,75 @@
+.login-section {
+  display: flex;
+  .login-image {
+    width: 725px;
+    height: 847px;
+  }
+  .txt-container {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    row-gap: 80px;
+  }
+  .card-container {
+    width: 500px;
+    height: 650px;
+    border: 1px solid #ffffff87;
+    border-radius: 10px;
+    background-color: rgba(58, 58, 58, 0.85);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 27px 39px 32px 39px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 22px;
+    h3 {
+      font-size: $fontS;
+    }
+
+    .signup-input {
+      margin-top: 10px;
+      width: 100%;
+      height: 46px;
+      border-radius: 9px;
+      border: 1px solid #ffffff69;
+      padding: 14px 0px 14px 20px;
+    }
+    .txt-margin {
+      margin-top: 13px;
+    }
+    .checkbox-container {
+      align-items: center;
+      .checkbox {
+        appearance: none;
+        width: 15px;
+        height: 15px;
+        border-radius: 3px;
+        border: 1px solid #fffffb;
+      }
+      .checkbox:checked {
+        background-image: url("../images/check.svg");
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+    }
+    .sumbit-btn {
+      background-color: #fffffb;
+      width: 140px;
+      height: 42px;
+      border-radius: 8px;
+      border: none;
+      margin: auto;
+    }
+  }
+  .signup-question {
+    text-align: center;
+    .login-btn {
+      margin-left: 10px;
+      color: #ffffff;
+      font-weight: 600;
+    }
+  }
+  .login-gaps {
+    row-gap: 55px;
+  }
+}

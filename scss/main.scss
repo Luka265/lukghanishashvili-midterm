@@ -1,0 +1,19 @@
+@import "./reset";
+@import "./utilities";
+@import "./variables";
+@import "./header";
+@import "./hero";
+@import "./airx";
+@import "./lexo";
+@import "./about";
+@import "./footer";
+@import "./register";
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #1a1a1a;
+  color: white;
+}
+html {
+  scroll-behavior: smooth;
+}

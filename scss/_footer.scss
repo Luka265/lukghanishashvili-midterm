@@ -1,0 +1,29 @@
+footer {
+  padding-top: 50px;
+  height: 600px;
+  width: 100%;
+  .news-container {
+    width: 393px;
+    height: 150px;
+    border-bottom: solid 1px #fffffb;
+    h2 {
+      font-size: $fontL;
+      margin-bottom: 50px;
+    }
+    .newsletter {
+      border: none;
+      background-color: #1a1a1a;
+      font-size: $fontS;
+    }
+  }
+}
+.footer-car-list {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 45px;
+  font-size: $fontM;
+  a {
+    color: #fff;
+  }
+}

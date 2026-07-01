@@ -1,0 +1,53 @@
+.lexo-section {
+  height: 900px;
+  width: 100%;
+  background-image: url("../images/garage.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  .txt-placement {
+    @include flex-layout($justify: end, $align: center, $gap: 0rem);
+    .airx-txt {
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      row-gap: 40px;
+      text-align: center;
+      h2 {
+        font-size: $fontXl;
+      }
+      h3 {
+        font-size: $fontM;
+      }
+      .btn-container {
+        display: flex;
+        justify-content: center;
+        column-gap: 10px;
+        transition: all 0.25s ease;
+        .order-btn {
+          font-size: $fontS;
+          padding: 18px 40px;
+          background-color: #fff;
+          color: black;
+          border: none;
+          display: inline-block;
+          transition: all 0.25s ease;
+        }
+        .learn-btn {
+          font-size: $fontS;
+          padding: 18px 40px;
+          background-color: #1a1a1a;
+          color: #fff;
+          border: none;
+          display: inline-block;
+          transition: all 0.25s ease;
+        }
+        .order-btn:hover,
+        .learn-btn:hover {
+          transform: scale(1.2);
+        }
+      }
+    }
+  }
+}

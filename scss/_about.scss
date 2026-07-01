@@ -1,0 +1,43 @@
+.about-section {
+  height: 800px;
+  width: 100%;
+  @include flex-layout($justify: space-between, $align: center, $gap: 0rem);
+  .txt-container {
+    @include flex-layout($justify: space-between, $align: ce, $gap: 35px);
+    flex-direction: column;
+  }
+  .abt-title {
+    font-size: $fontS;
+  }
+  .abt-number {
+    font-size: $fontL;
+    font-weight: 400;
+  }
+  .abt-info {
+    font-size: $fontM;
+  }
+  .abt-title,
+  .abt-info,
+  .abt-number {
+    text-align: center;
+  }
+}
+.Key-features {
+  height: 400px;
+  width: 100%;
+  @include flex-layout($justify: space-between, $align: center, $gap: 0rem);
+  .feature-cards {
+    width: 330px;
+    height: 352px;
+    .feature-image {
+      width: 100%;
+      height: 286px;
+    }
+    .feature-txt {
+      font-size: $fontM;
+      margin-top: 25px;
+      text-align: center;
+      font-weight: 400;
+    }
+  }
+}
